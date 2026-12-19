@@ -162,18 +162,20 @@ IDAP 2025 — IEEE
 
 <!-- ==================== GITHUB ACTIVITY ==================== -->
 
+
 ## GitHub Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ysufsimsek&bg_color=0d1117&color=67e8f9&line=0891b2&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity"/>
-
-<br/>
-
-<img src="https://img.shields.io/github/followers/ysufsimsek?style=for-the-badge&logo=github&color=0891B2"/>
-<img src="https://img.shields.io/github/stars/ysufsimsek?style=for-the-badge&logo=github&color=164E63"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ysufsimsek/ysufsimsek/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ysufsimsek/ysufsimsek/output/snake.svg"/>
+  <img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/ysufsimsek/ysufsimsek/output/snake.svg"/>
+</picture>
 
 </div>
+
+
 
 <!-- ==================== CONTACT ==================== -->
 
