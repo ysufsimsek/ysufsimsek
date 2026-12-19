@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0891B2&height=230&section=header&text=Yusuf%20%C5%9Eim%C5%9Fek&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=AI%20%26%20NLP%20Researcher&descSize=20&descAlignY=55" alt="Yusuf Şimşek"/>
+<img width="100%" src="./banner.svg" alt="Yusuf Şimşek - AI & NLP Researcher"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Natural+Language+Processing;Large+Language+Models;Computational+Linguistics;Low-Resource+Languages;Human-AI+Comparative+Evaluation" alt="Research interests"/>
 
